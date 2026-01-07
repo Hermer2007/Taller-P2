@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar productos</title>
+        <!--Topografia 1-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&family=Tourney:ital,wght@0,100..900;1,100..900&display=swap" 
+            rel="stylesheet">
+        <!--Topografia 2-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&family=Space+Grotesk:wght@300..700&family=Tourney:ital,wght@0,100..900;1,100..900&display=swap" 
+            rel="stylesheet">
+        <!--Enlace tailwind-->
+        <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+        <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+        <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+
+    <header id="header">
+        <h1>Que necesitas el dia de hoy?</h1>
+        <img class="carrito" src="/images/carrtra.png" alt="Carrito de compras">
+    </header>
+
+
+    <form class="max-w-md mx-auto" id="search">   
+        <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">buscar</label>
+            <div class="relative">
+                <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+            <svg class="w-4 h-4 text-body" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"/></svg>
+            </div>
+                <input type="search" id="search" class="block w-full p-3 ps-9 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body" placeholder="Search" required />
+                <button type="button" class="absolute end-1.5 bottom-1.5 text-white bg-brand hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded text-xs px-3 py-1.5 focus:outline-none">Search</button>
+            </div>
+        </form>
+
+    <button class="volver" onclick="history.back()">Volver</button>
+    
+    <!--Contenedor-->
+    <div class="contenedor" id="contenedor">
+        <div>
+            <img src="/images/buscar.jpg" alt="Buscar productos">
+            <div class="informacion">
+                <p>Buscar productos</p>
+                <button>Buscar</button>
+            </div>
+        </div>
+
+        <div>
+            <img src="/images/explorar.avif" alt="Explorar categorías">
+            <div class="informacion">
+                <p>Explorar categorías</p>
+                <button>Explorar</button>
+            </div>
+        </div>
+
+        <div>
+            <img src="/images/seleccionar.jpg" alt="Seleccionar productos">
+            <div class="informacion">
+                <p>Seleccionar productos</p>
+                <button>Seleccionar</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="/js/index.js"></script>
+</html>
